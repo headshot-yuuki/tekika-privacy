@@ -2,6 +2,22 @@
   "version": 1,
   "announcements": [
     {
+      "id": "v5-sync-undo-holiday",
+      "title": "同期の表示・祝日の赤文字などを追加しました",
+      "body": "今回のアップデートの内容です。\n\n・同期の状態：設定の「データと同期」で、最後に同期した時刻を確認できます。インターネットにつながっていないときは「オフライン」と表示します。\n・手書きの「元に戻す」「やり直す」：手書きモードのとき、画面の左下にボタンが出ます。\n・祝日を赤く表示：設定の「祝日」でオンにすると、iPhone・iPadの「カレンダー」アプリの祝日カレンダーを読み取り、祝日の日付を赤くします。カレンダーへのアクセスの許可が必要です（読み取るのは祝日の日付だけです）。\n・予定の付箋：予定の付箋（繰り返し予定を含む）が、ふつうの付箋と同じ見た目と編集画面になりました。背景色・文字色・文字の大きさを変えられます。\n・カレンダーの表示：カレンダーの角を丸めず、画面の幅いっぱいに表示するようにしました。",
+      "type": "update",
+      "minVersion": "1.2.1",
+      "startDate": "2026-12-25T00:00:00Z",
+      "endDate": null,
+      "linkURL": null,
+      "localizations": {
+        "en": {
+          "title": "Sync status, red holidays and more",
+          "body": "Here's what's new in this update.\n\n• Sync status: In Settings > Data & Sync, you can see when this device last synced. When you're not connected to the internet, it shows \"Offline\".\n• Undo and Redo for handwriting: In handwriting mode, buttons appear at the bottom left of the screen.\n• Holidays in red: Turn on Settings > Holidays to show holidays in red, using the holiday calendar from the Calendar app on your iPhone or iPad. Calendar access is required (Tekika reads only holiday dates).\n• Event notes: Event notes (including recurring events) now look and edit the same way as regular notes. You can change the background color, text color and text size.\n• Calendar display: The calendar now fills the full width of the screen, without rounded corners."
+        }
+      }
+    },
+    {
       "id": "v4-widget-sync-improved",
       "title": "ウィジェットと同期を改善しました",
       "body": "ウィジェットへの手書き反映や端末間同期を大幅に改善しました。また、共有カレンダーの招待を数字コードで行えるようになりました。",
